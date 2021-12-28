@@ -4,8 +4,8 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "start": "nodemon src/index.ts",
-    "build": "tsc -p ./",
+    "start": "node init && nodemon src/index.ts",
+    "build": "node init && tsc -p ./",
     "seed": "ts-node temp/seed.ts",
     "clear": "ts-node temp/clear.ts"
   },
